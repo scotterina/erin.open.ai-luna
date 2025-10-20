@@ -1,0 +1,30 @@
+body {
+  background-color: black;
+  background-image: url("images/wavy-orange.jpg");
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-position: 0 0;
+  background-size: cover;
+  color: azure;
+  font-family: "Big Caslon";
+  border: 4px double #4e3613;
+}
+
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+#gallery img {
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+#gallery img:hover {
+  transform: scale(1.05);
+}
